@@ -1,6 +1,6 @@
 ICARUS runs as stand-alone, single user tool, applying a tethered VR headset. The hardware setup is as follows:
 
-<img width="900" src="https://github.com/ICARUS-Wiki/Manual/blob/main/Images/ICARUS_HW_setup.jpg">
+<img width="700" src="https://github.com/ICARUS-Wiki/Manual/blob/main/Images/ICARUS_HW_setup.jpg">
 
 &nbsp;
 
@@ -10,8 +10,8 @@ Minimum system requirements to run ICARUS are:
 
 <table border="0">
  <tr>
-    <td><b style="font-size:30px">Component<img width="200" height="1"></b></td>
-    <td><b style="font-size:30px">Requirement<img width="200" height="1"></b></td>
+    <td><b style="font-size:30px">Component<img width="250" height="1"></b></td>
+    <td><b style="font-size:30px">Requirement<img width="250" height="1"></b></td>
  </tr>
  <tr>
     <td>Processor</td>
@@ -31,8 +31,8 @@ Software dependencies are:
 
 <table border="0">
  <tr>
-    <td><b style="font-size:30px">Name<img width="200" height="1"></b></td>
-    <td><b style="font-size:30px">Link<img width="200" height="1"></b></td>
+    <td><b style="font-size:30px">Name<img width="250" height="1"></b></td>
+    <td><b style="font-size:30px">Link<img width="250" height="1"></b></td>
  </tr>
  <tr>
     <td>SteamVR</td>
