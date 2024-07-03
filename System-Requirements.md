@@ -1,3 +1,5 @@
+ICARUS is developed and tested for the **Valve Index HMD and Motion Controllers**.
+
 Minimum system requirements to run ICARUS are:
 
 <table border="0">
