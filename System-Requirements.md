@@ -9,4 +9,12 @@ Minimum system requirements to run ICARUS are:
     <td>Processor</td>
     <td>Dual Core with hyperthreading, or better</td>
  </tr>
+ <tr>
+    <td>RAM</td>
+    <td>8 GB, or more</td>
+ </tr>
+ <tr>
+    <td>Video card</td>
+    <td>NVIDIA GeForce GTX 970 ,AMD RX480, or better</td>
+ </tr>
 </table>
