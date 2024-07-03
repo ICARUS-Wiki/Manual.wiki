@@ -31,7 +31,7 @@ Software dependencies are:
 
 <table border="0">
  <tr>
-    <td><b style="font-size:30px">Name<img width="300" height="1"></b></td>
+    <td><b style="font-size:30px">Name<img width="290" height="1"></b></td>
     <td><b style="font-size:30px">Link<img width="250" height="1"></b></td>
  </tr>
  <tr>
