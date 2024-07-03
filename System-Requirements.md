@@ -32,7 +32,7 @@ Software dependencies are:
 <table border="0">
  <tr>
     <td><b style="font-size:30px">Name<img width="290" height="1"></b></td>
-    <td><b style="font-size:30px">Link<img width="310" height="1"></b></td>
+    <td><b style="font-size:30px">Link<img width="410" height="1"></b></td>
  </tr>
  <tr>
     <td>SteamVR</td>
