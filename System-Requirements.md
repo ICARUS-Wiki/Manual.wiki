@@ -2,7 +2,7 @@ ICARUS is developed and tested for the **Valve Index HMD and Motion Controllers*
 
 Minimum system requirements to run ICARUS are:
 
-<table border="0" style="width:100%">
+<table border="0" style="min-width:520px">
  <tr>
     <td width="50%"><b style="font-size:30px">Component<img width="200" height="1"></b></td>
     <td width="50%"><b style="font-size:30px">Requirement<img width="200" height="1"></b></td>
