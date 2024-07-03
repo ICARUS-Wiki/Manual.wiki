@@ -2,10 +2,10 @@ ICARUS is developed and tested for the **Valve Index HMD and Motion Controllers*
 
 Minimum system requirements to run ICARUS are:
 
- <table border="0" width="800">
+<table border="0" width="800">
  <tr>
-    <td><b style="font-size:30px">Component<img width="200" height="1"></b></td>
-    <td><b style="font-size:30px">Requirement<img width="200" height="1"></b></td>
+    <td width="50%"><b style="font-size:30px">Component<img width="200" height="1"></b></td>
+    <td width="50%"><b style="font-size:30px">Requirement<img width="200" height="1"></b></td>
  </tr>
  <tr>
     <td>Processor</td>
@@ -23,10 +23,10 @@ Minimum system requirements to run ICARUS are:
 
 Software dependencies are:
 
-<table border="0">
+<table border="0" width="800">
  <tr>
-    <td><b style="font-size:30px">Name<img width="200" height="1"></b></td>
-    <td><b style="font-size:30px">Link<img width="200" height="1"></b></td>
+    <td width="50%"><b style="font-size:30px">Name<img width="200" height="1"></b></td>
+    <td width="50%"><b style="font-size:30px">Link<img width="200" height="1"></b></td>
  </tr>
  <tr>
     <td>SteamVR</td>
