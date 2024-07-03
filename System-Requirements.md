@@ -6,7 +6,7 @@ Minimum system requirements to run ICARUS are:
     <td><b style="font-size:30px">Requirement</b></td>
  </tr>
  <tr>
-    <td>Processor<img width="441" height="1"></td>
-    <td>Dual Core with hyperthreading, or better</td>
+    <td>Processor<img width="200" height="1"></td>
+    <td>Dual Core with hyperthreading, or better<img width="200" height="1"></td>
  </tr>
 </table>
