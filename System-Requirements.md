@@ -1,1 +1,12 @@
-ICARUS (system) requirements. Also considering VR headset.
+Minimum system requirements to run ICARUS are:
+
+<table border="0">
+ <tr>
+    <td><b style="font-size:30px">Component</b></td>
+    <td><b style="font-size:30px">Requirement</b></td>
+ </tr>
+ <tr>
+    <td><img width="441" height="1">Processor</td>
+    <td>Dual Core with hyperthreading, or better</td>
+ </tr>
+</table>
