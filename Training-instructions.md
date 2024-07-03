@@ -7,3 +7,6 @@ Instructions related to the training
          <img src="https://img.youtube.com/vi/5yLzZikS15k/0.jpg" style="width:100%;">
       </a>
 </div>
+
+<video src="https://github.com/ICARUS-Wiki/Manual/blob/main/Movies/2023-05-17%2014-16-19.mkv" width="320" height="240" controls></video>
+
