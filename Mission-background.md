@@ -1,0 +1,1 @@
+As an aspiring AIT engineer you are about to embark on your first assignment! 
