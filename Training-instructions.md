@@ -5,7 +5,4 @@ Instructions related to the training
 <video width="320" height="240" controls>
   <source src="https://github.com/ICARUS-Wiki/Manual/blob/main/Movies/test.mp4" type="video/mp4">
 </video>
-
-https://github.com/ICARUS-Wiki/Manual/blob/main/Movies/test.mp4
-
-Press play to see the video.
+.
