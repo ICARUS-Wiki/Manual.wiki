@@ -9,5 +9,3 @@ Instructions related to the training
 https://github.com/ICARUS-Wiki/Manual/blob/main/Movies/test.mp4
 
 Press play to see the video.
-
-https://github.com/ICARUS-Wiki/Manual/blob/main/Movies/test.mp4
