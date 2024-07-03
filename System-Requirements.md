@@ -18,3 +18,17 @@ Minimum system requirements to run ICARUS are:
     <td>NVIDIA GeForce GTX 970 ,AMD RX480, or better</td>
  </tr>
 </table>
+
+Software dependencies are:
+
+<table border="0">
+ <tr>
+    <td><b style="font-size:30px">Name<img width="200" height="1"></b></td>
+    <td><b style="font-size:30px">Link<img width="200" height="1"></b></td>
+ </tr>
+ <tr>
+    <td>SteamVR</td>
+    <td>https://store.steampowered.com/app/250820/SteamVR</td>
+ </tr>
+</table>
+
