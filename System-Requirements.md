@@ -1,6 +1,6 @@
 ICARUS runs as stand-alone, single user tool, applying a tethered VR headset. The hardware setup is as follows:
 
-<img width="700" src="https://github.com/ICARUS-Wiki/Manual/blob/main/Images/ICARUS_HW_setup.jpg">
+<img width="750" src="https://github.com/ICARUS-Wiki/Manual/blob/main/Images/ICARUS_HW_setup.jpg">
 
 &nbsp;
 
