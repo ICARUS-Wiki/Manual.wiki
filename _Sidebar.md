@@ -4,7 +4,6 @@
   * [Introduction][Introduction]
   * [System Requirements][SystemRequirements]
   * [Starting ICARUS][StartingICARUS]
-
 * [Training Instructions][TrainingInstructions]
    * [Mission Background][MissionBackground]
    * [Cleanroom Introduction][CleanroomIntroduction]
