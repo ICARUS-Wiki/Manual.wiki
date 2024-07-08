@@ -8,7 +8,7 @@
    * [Mission Background][MissionBackground]
    * [Cleanroom Introduction][CleanroomIntroduction]
    * [Cleanroom Procedures and Regulations][CleanroomProcedures]
-   * [Training Tutorial][ICARUSTutorial]
+   * [Tutorial][ICARUSTutorial]
 * [Evaluation][Evaluation]
 * [About][AboutICARUS]
 
