@@ -8,6 +8,7 @@
    * [Mission Background][MissionBackground]
    * [Cleanroom Introduction][CleanroomIntroduction]
    * [Cleanroom Procedures and Regulations][CleanroomProcedures]
+   * [Training Tutorial][ICARUSTutorial]
 * [Evaluation][Evaluation]
 * [About][AboutICARUS]
 
@@ -22,3 +23,5 @@
 [Introduction]: https://github.com/ICARUS-Wiki/Manual/wiki/Introduction
 [CleanroomIntroduction]: https://github.com/ICARUS-Wiki/Manual/wiki/Cleanroom-introduction
 [CleanroomProcedures]: https://github.com/ICARUS-Wiki/Manual/wiki/Cleanroom-Procedures-and-Regulations
+
+[ICARUSTutorial]: https://github.com/ICARUS-Wiki/Manual/wiki/ICARUS-Tutorial
