@@ -4,8 +4,10 @@
   * [Introduction][Introduction]
   * [System Requirements][SystemRequirements]
   * [Starting ICARUS][StartingICARUS]
-* [Mission Background][MissionBackground]
+
 * [Training Instructions][TrainingInstructions]
+   * [Mission Background][MissionBackground]
+   * [Cleanroom Introduction][CleanroomIntroduction]
 * [Evaluation][Evaluation]
 * [About][AboutICARUS]
 
@@ -18,3 +20,4 @@
 [AboutICARUS]: https://github.com/ICARUS-Wiki/Manual/wiki/About-ICARUS
 [TrainingInstructions]: https://github.com/ICARUS-Wiki/Manual/wiki/Training-instructions
 [Introduction]:https://github.com/ICARUS-Wiki/Manual/wiki/Introduction
+[CleanroomIntroduction]:https://github.com/ICARUS-Wiki/Manual/wiki/Cleanroom-introduction
