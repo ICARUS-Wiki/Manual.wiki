@@ -9,6 +9,7 @@
    * [Cleanroom Introduction][CleanroomIntroduction]
    * [Cleanroom Procedures and Regulations][CleanroomProcedures]
    * [Tutorial][ICARUSTutorial]
+   * [Troubleshooting][ICARUSTroubleshooting]
 * [Evaluation][Evaluation]
 * [About][AboutICARUS]
 
@@ -23,5 +24,5 @@
 [Introduction]: https://github.com/ICARUS-Wiki/Manual/wiki/Introduction
 [CleanroomIntroduction]: https://github.com/ICARUS-Wiki/Manual/wiki/Cleanroom-introduction
 [CleanroomProcedures]: https://github.com/ICARUS-Wiki/Manual/wiki/Cleanroom-Procedures-and-Regulations
-
 [ICARUSTutorial]: https://github.com/ICARUS-Wiki/Manual/wiki/ICARUS-Tutorial
+[ICARUSTroubleshooting]: https://github.com/ICARUS-Wiki/Manual/wiki/Troubleshooting
